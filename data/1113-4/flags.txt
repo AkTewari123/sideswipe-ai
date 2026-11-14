@@ -1,0 +1,103 @@
+FLAG: missing jump indicator,  FLAG: velocity flagged: mininum speed not met - vx: 0.0, vy: 0.0, speed: 0.0,  For observation number: 0 
+FLAG: missing jump indicator,  FLAG: velocity flagged: mininum speed not met - vx: 0.0, vy: 0.0, speed: 0.0,  For observation number: 1 
+FLAG: missing jump indicator,  FLAG: velocity flagged: mininum speed not met - vx: -0.02901933854019705, vy: 0.003215423195704253, speed: 0.029196934010920373,  For observation number: 2 
+FLAG: velocity flagged: mininum speed not met - vx: 0.049273629181007764, vy: -0.008584714050259484, speed: 0.050015875959460936,  For observation number: 3 
+FLAG: missing jump indicator,  For observation number: 4 
+FLAG: missing jump indicator,  For observation number: 5 
+FLAG: missing jump indicator,  FLAG: velocity flagged: mininum speed not met - vx: -0.11524655981920037, vy: -0.12774987309579744, speed: 0.1720517353186328,  For observation number: 6 
+FLAG: velocity flagged: mininum speed not met - vx: 0.12900186973365155, vy: -0.03849547839499104, speed: 0.13462311930585039,  For observation number: 7 
+FLAG: velocity flagged: mininum speed not met - vx: 0.12455881082076453, vy: 0.04039671893904351, speed: 0.1309457607336835,  For observation number: 8 
+FLAG: velocity flagged: mininum speed not met - vx: 0.1287631332748548, vy: -0.0540477591936296, speed: 0.13964635607351375,  FLAG: absurd velocity 66 on goal,  For observation number: 9 
+FLAG: absurd velocity 59 on goal,  For observation number: 10 
+FLAG: missing boost indicator,  FLAG: absurd velocity 53 on goal,  For observation number: 11 
+FLAG: missing boost indicator,  For observation number: 12 
+FLAG: missing boost indicator,  For observation number: 13 
+FLAG: missing boost indicator,  For observation number: 14 
+FLAG: missing boost indicator,  For observation number: 15 
+FLAG: missing jump indicator,  FLAG: missing boost indicator,  For observation number: 16 
+For observation number: 17 
+FLAG: missing boost indicator,  For observation number: 18 
+FLAG: missing boost indicator,  For observation number: 19 
+For observation number: 20 
+FLAG: cars=1 (expected 2),  FLAG: missing jump indicator,  For observation number: 21 
+FLAG: cars=1 (expected 2),  For observation number: 22 
+FLAG: cars=1 (expected 2),  FLAG: missing boost indicator,  For observation number: 23 
+FLAG: missing boost indicator,  For observation number: 24 
+FLAG: velocity flagged: mininum speed not met - vx: 0.07577574155215969, vy: 0.023405521837124004, speed: 0.0793081424586895,  For observation number: 25 
+For observation number: 26 
+For observation number: 27 
+For observation number: 28 
+FLAG: missing boost indicator,  For observation number: 29 
+FLAG: missing boost indicator,  For observation number: 30 
+For observation number: 31 
+For observation number: 32 
+For observation number: 33 
+For observation number: 34 
+For observation number: 35 
+For observation number: 36 
+FLAG: missing jump indicator,  For observation number: 37 
+FLAG: missing jump indicator,  For observation number: 38 
+For observation number: 39 
+FLAG: missing jump indicator,  For observation number: 40 
+FLAG: missing jump indicator,  For observation number: 41 
+FLAG: missing jump indicator,  For observation number: 42 
+FLAG: missing jump indicator,  For observation number: 43 
+FLAG: missing jump indicator,  For observation number: 44 
+FLAG: missing jump indicator,  FLAG: balls=2 (expected 1),  For observation number: 45 
+FLAG: missing jump indicator,  For observation number: 46 
+For observation number: 47 
+For observation number: 48 
+For observation number: 49 
+FLAG: absurd velocity 134 on goal,  For observation number: 50 
+For observation number: 51 
+For observation number: 52 
+For observation number: 53 
+For observation number: 54 
+FLAG: missing jump indicator,  For observation number: 55 
+FLAG: missing jump indicator,  For observation number: 56 
+FLAG: cars=1 (expected 2),  FLAG: missing jump indicator,  FLAG: balls=2 (expected 1),  For observation number: 57 
+FLAG: cars=1 (expected 2),  For observation number: 58 
+FLAG: cars=1 (expected 2),  FLAG: missing boost indicator,  For observation number: 59 
+For observation number: 60 
+FLAG: missing boost indicator,  For observation number: 61 
+FLAG: missing jump indicator,  For observation number: 62 
+For observation number: 63 
+For observation number: 64 
+For observation number: 65 
+For observation number: 66 
+For observation number: 67 
+For observation number: 68 
+For observation number: 69 
+FLAG: joysticks=0 (expected 1),  For observation number: 70 
+For observation number: 71 
+For observation number: 72 
+For observation number: 73 
+FLAG: joysticks=0 (expected 1),  For observation number: 74 
+FLAG: joysticks=0 (expected 1),  For observation number: 75 
+For observation number: 76 
+For observation number: 77 
+For observation number: 78 
+For observation number: 79 
+For observation number: 80 
+For observation number: 81 
+For observation number: 82 
+For observation number: 83 
+For observation number: 84 
+For observation number: 85 
+For observation number: 86 
+For observation number: 87 
+For observation number: 88 
+For observation number: 89 
+For observation number: 90 
+FLAG: missing jump indicator,  For observation number: 91 
+FLAG: cars=1 (expected 2),  FLAG: missing jump indicator,  FLAG: balls=2 (expected 1),  For observation number: 92 
+FLAG: cars=1 (expected 2),  FLAG: balls=2 (expected 1),  For observation number: 93 
+FLAG: cars=1 (expected 2),  For observation number: 94 
+FLAG: cars=1 (expected 2),  For observation number: 95 
+FLAG: cars=1 (expected 2),  For observation number: 96 
+For observation number: 97 
+For observation number: 98 
+For observation number: 99 
+For observation number: 100 
+FLAG: balls=0 (expected 1),  For observation number: 101 
+For observation number: 102 
