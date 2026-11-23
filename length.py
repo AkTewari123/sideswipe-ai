@@ -1,9 +1,9 @@
 import statistics
-
 import subprocess
 from pathlib import Path
 
 VIDEO_DIR = Path("./training")
+DATA_DIR = Path("./data")  # expects ./data/{video_num}/data.jsonl
 VIDEO_EXTS = {".mp4", ".mov", ".mkv", ".avi", ".webm", ".m4v", ".flv", ".wmv"}
 
 
@@ -27,29 +27,65 @@ def get_duration(path: Path) -> float:
     return float(result.stdout.strip())
 
 
+def count_lines(path: Path) -> int:
+    """Count non-empty lines in a .jsonl file (one JSON record per line)."""
+    with path.open("r", encoding="utf-8") as fh:
+        return sum(1 for line in fh if line.strip())
+
+
 def format_hms(seconds: float) -> str:
     h, rem = divmod(int(round(seconds)), 3600)
     m, s = divmod(rem, 60)
     return f"{h:02d}:{m:02d}:{s:02d}"
 
 
-total = 0.0
-count = 0
+def sort_key(p: Path):
+    """Sort numeric folder names numerically (2 before 10), others alphabetically."""
+    name = p.parent.name
+    return (0, int(name)) if name.isdigit() else (1, name)
+
+
+# ---------------- Videos ----------------
+print("=== Videos ===")
 times = []
 for f in sorted(VIDEO_DIR.rglob("*")):  # use .glob("*") to skip subfolders
-    # print(f)
     if f.is_file() and f.suffix.lower() in VIDEO_EXTS:
-        # print("reading file")
         try:
             d = get_duration(f)
-            total += d
             times.append(d)
-            count += 1
             print(f"{format_hms(d)}  {f.name}")
         except (subprocess.CalledProcessError, ValueError):
             print(f"[skipped] could not read duration: {f.name}")
 
-print(f"\n{count} videos, total length: {format_hms(total)} ({total:.2f} seconds)")
-print(
-    f"median video length: {statistics.median(times)}, mean video length: {statistics.mean(times)}, num videos: {len(times)}"
-)
+if times:
+    total = sum(times)
+    print(
+        f"\n{len(times)} videos, total length: {format_hms(total)} ({total:.2f} seconds)"
+    )
+    print(
+        f"median video length: {format_hms(statistics.median(times))}, "
+        f"mean video length: {format_hms(statistics.mean(times))}"
+    )
+else:
+    print("No videos found.")
+
+# ---------------- data.jsonl files ----------------
+print("\n=== data.jsonl ===")
+line_counts = []
+for f in sorted(DATA_DIR.glob("*/data.jsonl"), key=sort_key):
+    try:
+        n = count_lines(f)
+        line_counts.append(n)
+        print(f"{n:>8} lines  {f.parent.name}/data.jsonl")
+    except (OSError, UnicodeDecodeError) as e:
+        print(f"[skipped] could not read {f}: {e}")
+
+if line_counts:
+    print(f"\n{len(line_counts)} files, total lines: {sum(line_counts)}")
+    print(
+        f"mean lines per file: {statistics.mean(line_counts):.1f}, "
+        f"median lines per file: {statistics.median(line_counts)}, "
+        f"min: {min(line_counts)}, max: {max(line_counts)}"
+    )
+else:
+    print(f"No data.jsonl files found under {DATA_DIR}/*/")

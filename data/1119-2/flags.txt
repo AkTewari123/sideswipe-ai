@@ -1,0 +1,134 @@
+FLAG: velocity flagged: mininum speed not met - vx: 0.0, vy: 0.0, speed: 0.0,  For observation number: 0 
+For observation number: 1 
+For observation number: 2 
+For observation number: 3 
+For observation number: 4 
+For observation number: 5 
+For observation number: 6 
+FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 0.7547220034399269, curr_speed: 3.89602800372262, diff: 3.141306000282693,  For observation number: 7 
+For observation number: 8 
+FLAG: missing boost indicator,  For observation number: 9 
+FLAG: missing boost indicator,  For observation number: 10 
+FLAG: missing jump indicator,  For observation number: 11 
+For observation number: 12 
+FLAG: missing boost indicator,  For observation number: 13 
+FLAG: missing boost indicator,  For observation number: 14 
+For observation number: 15 
+For observation number: 16 
+For observation number: 17 
+FLAG: missing boost indicator,  For observation number: 18 
+For observation number: 19 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 4.8003760927713035, curr_speed: 7.837360960372201, diff: 3.0369848676008973,  For observation number: 20 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 7.837360960372201, curr_speed: 3.964671007095182, diff: 3.872689953277019,  For observation number: 21 
+For observation number: 22 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 3.419460615622115, curr_speed: 9.294280508235538, diff: 5.874819892613423,  For observation number: 23 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 9.294280508235538, curr_speed: 2.3449316690872433, diff: 6.9493488391482945,  For observation number: 24 
+FLAG: missing jump indicator,  FLAG: balls=3 (expected 1),  For observation number: 25 
+FLAG: cars=1 (expected 2),  FLAG: balls=2 (expected 1),  For observation number: 26 
+FLAG: cars=1 (expected 2),  For observation number: 27 
+FLAG: cars=1 (expected 2),  For observation number: 28 
+FLAG: cars=1 (expected 2),  For observation number: 29 
+FLAG: cars=1 (expected 2),  For observation number: 30 
+For observation number: 31 
+For observation number: 32 
+For observation number: 33 
+For observation number: 34 
+For observation number: 35 
+For observation number: 36 
+For observation number: 37 
+For observation number: 38 
+For observation number: 39 
+FLAG: cars=1 (expected 2),  For observation number: 40 
+FLAG: cars=1 (expected 2),  For observation number: 41 
+FLAG: cars=1 (expected 2),  For observation number: 42 
+FLAG: cars=1 (expected 2),  For observation number: 43 
+For observation number: 44 
+For observation number: 45 
+For observation number: 46 
+For observation number: 47 
+For observation number: 48 
+For observation number: 49 
+For observation number: 50 
+For observation number: 51 
+FLAG: missing boost indicator,  For observation number: 52 
+FLAG: missing boost indicator,  For observation number: 53 
+FLAG: missing boost indicator,  For observation number: 54 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 3.222272595693973, curr_speed: 8.763849925110547, diff: 5.541577329416574,  For observation number: 55 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 8.763849925110547, curr_speed: 3.0155992041009996, diff: 5.748250721009548,  For observation number: 56 
+For observation number: 57 
+FLAG: missing boost indicator,  For observation number: 58 
+FLAG: missing boost indicator,  For observation number: 59 
+For observation number: 60 
+For observation number: 61 
+FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 5.363033605240038, curr_speed: 1.6189712035926145, diff: 3.7440624016474238,  For observation number: 62 
+For observation number: 63 
+For observation number: 64 
+FLAG: missing boost indicator,  For observation number: 65 
+FLAG: missing boost indicator,  For observation number: 66 
+FLAG: missing boost indicator,  For observation number: 67 
+FLAG: missing boost indicator,  For observation number: 68 
+For observation number: 69 
+For observation number: 70 
+For observation number: 71 
+For observation number: 72 
+For observation number: 73 
+For observation number: 74 
+For observation number: 75 
+For observation number: 76 
+FLAG: balls=0 (expected 1),  For observation number: 77 
+FLAG: balls=0 (expected 1),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.8582926640838682, curr_speed: 6.373705988514809, diff: 4.5154133244309405,  For observation number: 78 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.373705988514809, curr_speed: 1.33724238972239, diff: 5.036463598792419,  For observation number: 79 
+For observation number: 80 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.4250531322327935, curr_speed: 8.560062247983408, diff: 7.135009115750615,  For observation number: 81 
+FLAG: cars=1 (expected 2),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 8.560062247983408, curr_speed: 2.95796550312692, diff: 5.602096744856489,  For observation number: 82 
+FLAG: cars=1 (expected 2),  FLAG: missing boost indicator,  For observation number: 83 
+FLAG: cars=1 (expected 2),  FLAG: missing boost indicator,  For observation number: 84 
+FLAG: cars=1 (expected 2),  For observation number: 85 
+FLAG: cars=1 (expected 2),  For observation number: 86 
+For observation number: 87 
+FLAG: joysticks=0 (expected 1),  For observation number: 88 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: 0.03628951536273364, vy: -0.07323459002763508, speed: 0.08173269909759415,  For observation number: 89 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: -0.12492826878887468, vy: -0.11225971421391334, speed: 0.16795629127238676,  For observation number: 90 
+For observation number: 91 
+For observation number: 92 
+For observation number: 93 
+For observation number: 94 
+FLAG: velocity flagged: mininum speed not met - vx: -0.132512745097476, vy: -0.11929310123810011, speed: 0.17829882673835026,  For observation number: 95 
+FLAG: velocity flagged: mininum speed not met - vx: -0.08686972265549325, vy: -0.10096283120386713, speed: 0.13319099819035402,  For observation number: 96 
+FLAG: velocity flagged: mininum speed not met - vx: -0.07158539981196978, vy: -0.18058766952282684, speed: 0.19425852838402047,  For observation number: 97 
+FLAG: velocity flagged: mininum speed not met - vx: -0.02842537474070308, vy: -0.16947209778569924, speed: 0.17183944208776694,  For observation number: 98 
+FLAG: velocity flagged: mininum speed not met - vx: -0.05220306752606921, vy: -0.16061543695048244, speed: 0.16888599363453957,  For observation number: 99 
+FLAG: velocity flagged: mininum speed not met - vx: -0.046982760773462286, vy: -0.1445538932554342, speed: 0.1519973942710856,  For observation number: 100 
+FLAG: velocity flagged: mininum speed not met - vx: -0.0395336165510717, vy: -0.0379069285457858, speed: 0.054770814028846426,  For observation number: 101 
+FLAG: velocity flagged: mininum speed not met - vx: -0.1327049933993245, vy: -0.0533603366224945, speed: 0.1430312581136749,  For observation number: 102 
+FLAG: velocity flagged: mininum speed not met - vx: -0.10348897291726401, vy: -0.04487345542899174, speed: 0.11279891186358099,  For observation number: 103 
+FLAG: velocity flagged: mininum speed not met - vx: -0.05642945406258499, vy: -0.020616527650350883, speed: 0.06007765390025706,  For observation number: 104 
+FLAG: velocity flagged: mininum speed not met - vx: -0.0189670717460734, vy: -0.012253892158191214, speed: 0.02258113557032232,  For observation number: 105 
+FLAG: velocity flagged: mininum speed not met - vx: -0.054339027671493796, vy: -0.023821407267140417, speed: 0.05933118381146915,  For observation number: 106 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: -0.024688306792568688, vy: -0.12214153926674237, speed: 0.12461166922376557,  For observation number: 107 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: 0.05386865499144748, vy: -0.06190579487315447, speed: 0.08206192435877115,  For observation number: 108 
+FLAG: velocity flagged: mininum speed not met - vx: 0.0572892592873565, vy: -0.05743719137911791, speed: 0.0811239186874955,  For observation number: 109 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: 0.01576701135828496, vy: -0.04469390903733667, speed: 0.04739350327006869,  For observation number: 110 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: -0.03219593134003441, vy: -0.04899115102903956, speed: 0.05862346692240551,  For observation number: 111 
+FLAG: velocity flagged: mininum speed not met - vx: -0.028976338206030967, vy: -0.04409203592613561, speed: 0.052761120230164965,  For observation number: 112 
+FLAG: velocity flagged: mininum speed not met - vx: -0.004002412742406029, vy: -0.041394504945541616, speed: 0.041587550390075195,  For observation number: 113 
+FLAG: velocity flagged: mininum speed not met - vx: 0.050009577357069686, vy: -0.03725505445098746, speed: 0.06236102075478542,  For observation number: 114 
+FLAG: velocity flagged: mininum speed not met - vx: 0.014258615989378741, vy: -0.035237659111781366, speed: 0.03801316547738001,  For observation number: 115 
+FLAG: velocity flagged: mininum speed not met - vx: 0.01916966154560514, vy: 0.15493772266787312, speed: 0.15611910142349594,  For observation number: 116 
+FLAG: joysticks=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: 0.029558580330040326, vy: 0.05041545890847364, speed: 0.05844166465869569,  For observation number: 117 
+FLAG: velocity flagged: mininum speed not met - vx: -0.022704658022339272, vy: 0.04294509433399655, speed: 0.048577593839827404,  For observation number: 118 
+FLAG: velocity flagged: mininum speed not met - vx: -0.017436126663117286, vy: 0.13075415064379073, speed: 0.1319115856306465,  For observation number: 119 
+FLAG: velocity flagged: mininum speed not met - vx: -0.0529611770968323, vy: 0.10488583125464368, speed: 0.11749861223631376,  For observation number: 120 
+FLAG: velocity flagged: mininum speed not met - vx: -0.07016137701666411, vy: 0.09626997022692503, speed: 0.11912399419246954,  For observation number: 121 
+FLAG: velocity flagged: mininum speed not met - vx: -0.044805333542529385, vy: 0.08284077985426389, speed: 0.09418127584992636,  For observation number: 122 
+FLAG: velocity flagged: mininum speed not met - vx: -0.004033619687939076, vy: 0.08274049672888202, speed: 0.08283875836061926,  For observation number: 123 
+FLAG: velocity flagged: mininum speed not met - vx: 0.10206606124911682, vy: -0.09858367545545897, speed: 0.14190215616831103,  For observation number: 124 
+FLAG: velocity flagged: mininum speed not met - vx: 0.03980007413983685, vy: -0.003491665478898287, speed: 0.039952942687029196,  For observation number: 125 
+For observation number: 126 
+FLAG: missing boost indicator,  FLAG: velocity flagged: mininum speed not met - vx: 0.06550638130459144, vy: -0.17698949614240356, speed: 0.18872299207135418,  For observation number: 127 
+FLAG: missing boost indicator,  FLAG: velocity flagged: mininum speed not met - vx: 0.009547716648080157, vy: -0.1805947682866403, speed: 0.18084697737506517,  For observation number: 128 
+FLAG: velocity flagged: mininum speed not met - vx: 0.0725774856251797, vy: -0.1440019786859199, speed: 0.1612577479848125,  For observation number: 129 
+FLAG: velocity flagged: mininum speed not met - vx: 0.10094897842153597, vy: -0.13657224194983453, speed: 0.16983130899676854,  For observation number: 130 
+FLAG: velocity flagged: mininum speed not met - vx: 0.021434905666566556, vy: -0.03440899926388452, speed: 0.04053929465687103,  For observation number: 131 
+FLAG: velocity flagged: mininum speed not met - vx: -0.008030085790058102, vy: -0.030968099337496068, speed: 0.03199227179136732,  For observation number: 132 
+FLAG: cars=1 (expected 2),  FLAG: joysticks=2 (expected 1),  FLAG: balls=0 (expected 1),  FLAG: velocity flagged: mininum speed not met - vx: -0.003637316223646512, vy: -0.1153495548211365, speed: 0.11540688829851178,  For observation number: 133 
