@@ -1,0 +1,155 @@
+FLAG: velocity flagged: mininum speed not met - vx: 0.0, vy: 0.0, speed: 0.0,  For observation number: 0 
+For observation number: 1 
+For observation number: 2 
+FLAG: cars=3 (expected 2),  For observation number: 3 
+For observation number: 4 
+For observation number: 5 
+For observation number: 6 
+FLAG: cars=3 (expected 2),  For observation number: 7 
+For observation number: 8 
+For observation number: 9 
+For observation number: 10 
+FLAG: missing boost indicator,  For observation number: 11 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 12 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 13 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 14 
+FLAG: cars=4 (expected 2),  FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 9.927546360662511, curr_speed: 5.306590879470062, diff: 4.620955481192449,  For observation number: 15 
+FLAG: missing boost indicator,  For observation number: 16 
+FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 8.259255379042207, curr_speed: 3.142216793268983, diff: 5.117038585773225,  For observation number: 17 
+FLAG: missing boost indicator,  For observation number: 18 
+FLAG: missing boost indicator,  For observation number: 19 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 20 
+FLAG: missing boost indicator,  For observation number: 21 
+For observation number: 22 
+For observation number: 23 
+For observation number: 24 
+For observation number: 25 
+FLAG: cars=3 (expected 2),  For observation number: 26 
+FLAG: cars=3 (expected 2),  For observation number: 27 
+For observation number: 28 
+For observation number: 29 
+For observation number: 30 
+For observation number: 31 
+FLAG: cars=3 (expected 2),  For observation number: 32 
+FLAG: cars=3 (expected 2),  For observation number: 33 
+FLAG: cars=3 (expected 2),  For observation number: 34 
+FLAG: balls=0 (expected 1),  For observation number: 35 
+FLAG: balls=0 (expected 1),  For observation number: 36 
+For observation number: 37 
+For observation number: 38 
+FLAG: cars=1 (expected 2),  For observation number: 39 
+FLAG: cars=1 (expected 2),  For observation number: 40 
+For observation number: 41 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 5.045261193859906, curr_speed: 0.5727466934926486, diff: 4.472514500367257,  For observation number: 42 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 0.5727466934926486, curr_speed: 4.645818241421064, diff: 4.073071547928415,  For observation number: 43 
+For observation number: 44 
+For observation number: 45 
+For observation number: 46 
+FLAG: cars=3 (expected 2),  For observation number: 47 
+FLAG: cars=3 (expected 2),  For observation number: 48 
+FLAG: cars=3 (expected 2),  For observation number: 49 
+FLAG: cars=3 (expected 2),  For observation number: 50 
+FLAG: cars=3 (expected 2),  For observation number: 51 
+FLAG: cars=3 (expected 2),  For observation number: 52 
+FLAG: cars=3 (expected 2),  For observation number: 53 
+For observation number: 54 
+For observation number: 55 
+For observation number: 56 
+FLAG: cars=3 (expected 2),  FLAG: joysticks=0 (expected 1),  For observation number: 57 
+For observation number: 58 
+FLAG: cars=3 (expected 2),  For observation number: 59 
+FLAG: cars=4 (expected 2),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 9.484448446896366, curr_speed: 5.233294135167888, diff: 4.251154311728477,  For observation number: 60 
+For observation number: 61 
+FLAG: cars=3 (expected 2),  For observation number: 62 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 5.634910410179512, curr_speed: 0.4484055816118301, diff: 5.186504828567682,  For observation number: 63 
+FLAG: cars=3 (expected 2),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 0.4484055816118301, curr_speed: 6.458202996080752, diff: 6.009797414468922,  For observation number: 64 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.458202996080752, curr_speed: 0.151745480688606, diff: 6.306457515392146,  For observation number: 65 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 0.151745480688606, curr_speed: 6.710230131460582, diff: 6.558484650771976,  For observation number: 66 
+For observation number: 67 
+FLAG: cars=3 (expected 2),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.96123773637562, curr_speed: 0.7651445735417725, diff: 6.196093162833847,  For observation number: 68 
+FLAG: cars=3 (expected 2),  For observation number: 69 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 0.9157169366141766, curr_speed: 7.343141851457113, diff: 6.427424914842936,  For observation number: 70 
+FLAG: cars=4 (expected 2),  For observation number: 71 
+FLAG: cars=3 (expected 2),  For observation number: 72 
+For observation number: 73 
+For observation number: 74 
+For observation number: 75 
+For observation number: 76 
+For observation number: 77 
+For observation number: 78 
+FLAG: cars=3 (expected 2),  For observation number: 79 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 8.118865299248322, curr_speed: 1.441927822942104, diff: 6.676937476306218,  For observation number: 80 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.441927822942104, curr_speed: 8.06536934411714, diff: 6.623441521175037,  For observation number: 81 
+For observation number: 82 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 7.856755014811226, curr_speed: 1.1584103071481073, diff: 6.698344707663118,  For observation number: 83 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.1584103071481073, curr_speed: 7.571196055158888, diff: 6.41278574801078,  For observation number: 84 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 7.571196055158888, curr_speed: 0.5683890726570332, diff: 7.002806982501855,  For observation number: 85 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 0.5683890726570332, curr_speed: 6.507725638702345, diff: 5.939336566045312,  For observation number: 86 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.507725638702345, curr_speed: 0.8192436368670588, diff: 5.688482001835286,  For observation number: 87 
+For observation number: 88 
+For observation number: 89 
+For observation number: 90 
+FLAG: cars=3 (expected 2),  For observation number: 91 
+FLAG: cars=3 (expected 2),  For observation number: 92 
+For observation number: 93 
+For observation number: 94 
+FLAG: cars=4 (expected 2),  For observation number: 95 
+FLAG: cars=4 (expected 2),  For observation number: 96 
+FLAG: cars=3 (expected 2),  For observation number: 97 
+FLAG: cars=4 (expected 2),  For observation number: 98 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.494472360936884, curr_speed: 1.2317195155087806, diff: 5.262752845428103,  For observation number: 99 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.2317195155087806, curr_speed: 8.431997806689312, diff: 7.200278291180531,  For observation number: 100 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 8.431997806689312, curr_speed: 2.1605075503551148, diff: 6.2714902563341965,  For observation number: 101 
+For observation number: 102 
+FLAG: cars=3 (expected 2),  For observation number: 103 
+FLAG: balls=2 (expected 1),  For observation number: 104 
+FLAG: cars=3 (expected 2),  For observation number: 105 
+FLAG: cars=4 (expected 2),  For observation number: 106 
+FLAG: cars=3 (expected 2),  For observation number: 107 
+For observation number: 108 
+FLAG: missing boost indicator,  For observation number: 109 
+FLAG: missing boost indicator,  For observation number: 110 
+FLAG: cars=3 (expected 2),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.8341080182410978, curr_speed: 6.388703382169229, diff: 4.554595363928131,  For observation number: 111 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.388703382169229, curr_speed: 2.4226428405067244, diff: 3.9660605416625048,  For observation number: 112 
+FLAG: missing boost indicator,  For observation number: 113 
+FLAG: missing boost indicator,  For observation number: 114 
+For observation number: 115 
+For observation number: 116 
+FLAG: missing boost indicator,  For observation number: 117 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 118 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 119 
+FLAG: missing boost indicator,  For observation number: 120 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 121 
+FLAG: missing boost indicator,  For observation number: 122 
+FLAG: missing boost indicator,  For observation number: 123 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 124 
+FLAG: cars=4 (expected 2),  FLAG: missing boost indicator,  For observation number: 125 
+FLAG: cars=4 (expected 2),  FLAG: missing boost indicator,  For observation number: 126 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 127 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 128 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 129 
+FLAG: cars=4 (expected 2),  FLAG: missing boost indicator,  For observation number: 130 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 131 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 132 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 133 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 134 
+FLAG: missing boost indicator,  For observation number: 135 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 136 
+FLAG: cars=3 (expected 2),  For observation number: 137 
+FLAG: cars=3 (expected 2),  For observation number: 138 
+FLAG: cars=3 (expected 2),  For observation number: 139 
+FLAG: cars=3 (expected 2),  For observation number: 140 
+FLAG: cars=4 (expected 2),  FLAG: missing boost indicator,  For observation number: 141 
+FLAG: cars=3 (expected 2),  FLAG: missing boost indicator,  For observation number: 142 
+FLAG: missing jump indicator,  FLAG: joysticks=0 (expected 1),  FLAG: missing boost indicator,  For observation number: 143 
+FLAG: cars=3 (expected 2),  FLAG: missing jump indicator,  FLAG: joysticks=0 (expected 1),  FLAG: missing boost indicator,  For observation number: 144 
+FLAG: cars=3 (expected 2),  FLAG: missing jump indicator,  FLAG: missing boost indicator,  For observation number: 145 
+FLAG: cars=4 (expected 2),  FLAG: missing jump indicator,  FLAG: missing boost indicator,  For observation number: 146 
+FLAG: missing boost indicator,  For observation number: 147 
+FLAG: missing boost indicator,  For observation number: 148 
+FLAG: missing boost indicator,  For observation number: 149 
+FLAG: cars=3 (expected 2),  FLAG: joysticks=0 (expected 1),  FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 10.489106657796134, curr_speed: 36.32489710333503, diff: 25.835790445538898,  For observation number: 150 
+FLAG: cars=3 (expected 2),  FLAG: joysticks=0 (expected 1),  FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 36.32489710333503, curr_speed: 32.57606226197005, diff: 3.7488348413649817,  For observation number: 151 
+FLAG: cars=3 (expected 2),  FLAG: joysticks=0 (expected 1),  FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 32.57606226197005, curr_speed: 28.63486635891263, diff: 3.9411959030574195,  For observation number: 152 
+FLAG: missing boost indicator,  For observation number: 153 
+FLAG: cars=4 (expected 2),  FLAG: missing boost indicator,  FLAG: balls=0 (expected 1),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 25.967700442479337, curr_speed: 21.395155076197387, diff: 4.57254536628195,  For observation number: 154 

@@ -1,3 +1,52 @@
+import math
+
+# ref2's x-offset from ref1 as a fraction of the ref1->ref2 span (zoom-independent).
+_LAST_REF2_FRAC = None
+FALLBACK_SPAN_PX = 555.0
+
+
+def get_origin(detections, units_per_span=10.0, prev_ref=(), who=""):
+    """
+    The ONE place that decides the coordinate frame.
+    Returns (ox, oy, ppu, rx, ry):
+      ox, oy : origin in pixels  (x = midpoint of ref1.x and ref2.x,
+                                  y = ref1's y + drift correction)
+      ppu    : pixels per unit   (ref1->ref2 span / units_per_span)
+      rx, ry : ref1 centre in pixels (for drawing the marker)
+    Returns None if there is no ref1 and no prev_ref.
+    """
+    global _LAST_REF2_FRAC
+    ref = find_class_center(detections, "ref1") or (prev_ref or None)
+    if ref is None:
+        return None
+    ref2 = find_class_center(detections, "ref2")
+    rx, ry = ref
+
+    # --- scale ---
+    span = math.hypot(ref2[0] - rx, ref2[1] - ry) if ref2 is not None else 0.0
+    if span <= 0:
+        print(f"{who}: span invalid -> fallback {FALLBACK_SPAN_PX:.0f}px")
+        span = FALLBACK_SPAN_PX
+    ppu = span / units_per_span
+    # --- origin x: midpoint of ref1.x and ref2.x, or ref1 + half the last known offset ---
+    if ref2 is not None:
+        _LAST_REF2_FRAC = (ref2[0] - rx) / span
+    else:
+        frac = _LAST_REF2_FRAC if _LAST_REF2_FRAC is not None else 0.0
+        src = "previous" if _LAST_REF2_FRAC is not None else "NO previous (using 0)"
+        half_px = frac * span / 2.0
+        print(
+            f"{who}: ref2 absent -> shifting origin from ref1 by half the {src} offset "
+            f"{half_px:+.1f}px ({frac * units_per_span / 2.0:+.3f} units)"
+        )
+
+    # --- origin x: ref1 x
+    # & y: ref1 + drift correction (units -> pixels) ---
+    ox = rx
+    oy = ry + _ref1_y_offset(ry) * ppu
+    return ox, oy, ppu, rx, ry
+
+
 def _names(detections):
     """Class-name array straight from the detections object."""
     return detections.data["class_name"]
@@ -44,27 +93,11 @@ def absolute_coords(
     ),
     prev_ref=(),
 ):
-    ref = find_class_center(detections, "ref1")
-    ref2 = find_class_center(detections, "ref2")
-    if ref is None:
-        ref = prev_ref
-    rx, ry = ref
-    span = -1
-    try:
-        span = ((ref2[0] - rx) ** 2 + (ref2[1] - ry) ** 2) ** 0.5
-        if span <= 0:
-            raise Exception("span invalid")
-    except Exception:
-        print("Fallback value")
-        span = 555
-    if span == 0:
+    o = get_origin(detections, units_per_span, prev_ref, who="absolute_coords")
+    if o is None:
         return None
-    upp = units_per_span / span
-
-    # ref1 drift correction: once ref1 sits at/below 690px, shift every y up by
-    # how far it is below the 670px baseline, at 55.5 px per unit.
-    y_offset = _ref1_y_offset(ry)
-
+    ox, oy, ppu, rx, ry = o
+    upp = 1.0 / ppu
     names = _names(detections)
     out = {}
     for i, name in enumerate(names):
@@ -72,8 +105,8 @@ def absolute_coords(
             continue
         x1, y1, x2, y2 = detections.xyxy[i]
         cx, cy = (x1 + x2) / 2.0, (y1 + y2) / 2.0
-        ux = (cx - rx) * upp
-        uy = (ry - cy) * upp + y_offset
+        ux = (cx - ox) * upp
+        uy = (oy - cy) * upp
         out.setdefault(name, []).append((ux, uy, cx, cy))
     return out
 
@@ -141,14 +174,15 @@ def draw_coord_system(
     cleaned=None,
     abs_center=(530, 1130),
     video="/923-1/",
-    units_per_span=5.0,
+    units_per_span=10.0,
     save=True,
     prev_ref=(),
 ):
     """
-    Overlay a ref-origin coordinate grid + detection boxes and save it.
-    Origin = ref center. Scale = ref->ref2 pixel span (cancels camera offset).
-    Square units, +y up. Returns annotated BGR image, or None if a marker is missing.
+    Overlay a coordinate grid + detection boxes and save it.
+    Origin = (ox, oy) from get_origin (x = ref2's x, y = ref1's y + drift).
+    Scale = ref1->ref2 pixel span. Square units, +y up.
+    Returns annotated BGR image, or None if there is no reference at all.
     """
 
     import os
@@ -156,31 +190,17 @@ def draw_coord_system(
     import numpy as np
     from datetime import datetime
 
-    ref = find_class_center(detections, "ref1")
-    ref2 = find_class_center(detections, "ref2")
-    if ref is None:
-        print("ref or ref2 not detected — using fallback")
-        ref = prev_ref
-    h, w = frame.shape[:2]
-    rx, ry = ref
-    span = -1
-    try:
-        span = ((ref2[0] - rx) ** 2 + (ref2[1] - ry) ** 2) ** 0.5
-        if span <= 0:
-            raise Exception("span invalid")
-    except Exception as e:
-        print("Fallback value")
-        span = 555
-    if span == 0:
-        print("ref and ref2 coincide — no scale")
+    o = get_origin(detections, units_per_span, prev_ref, who="draw_coord_system")
+    if o is None:
+        print("no ref1 and no prev_ref — no grid drawn")
         return None
-
-    ppu = span / units_per_span  # pixels per unit
-    upp = units_per_span / span  # units per pixel
-
-    # origin sits y_offset units below ref1, so labels match absolute_coords
-    y_offset = _ref1_y_offset(ry)
-    oy = ry + y_offset * ppu  # origin pixel y
+    ox, oy, ppu, rx, ry = o
+    upp = 1.0 / ppu
+    x_offset = (ox - rx) * upp  # origin's offset from ref1, in units
+    y_offset = (oy - ry) * upp
+    shifted = abs(ox - rx) > 0.5 or abs(oy - ry) > 0.5
+    ref2 = find_class_center(detections, "ref2")  # only for drawing its marker
+    h, w = frame.shape[:2]
 
     img = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR).copy()
 
@@ -192,10 +212,10 @@ def draw_coord_system(
     ref_color = (255, 200, 0)  # cyan-ish for the markers
 
     # --- grid: vertical lines at each integer x-unit ---
-    max_ux = int(np.ceil((w - rx) * upp))
-    min_ux = int(np.floor((0 - rx) * upp))
+    max_ux = int(np.ceil((w - ox) * upp))
+    min_ux = int(np.floor((0 - ox) * upp))
     for ux in range(min_ux, max_ux + 1):
-        px = int(rx + ux * ppu)
+        px = int(ox + ux * ppu)
         if 0 <= px < w:
             color = axis_color if ux == 0 else grid_color
             thick = 2 if ux == 0 else 1
@@ -224,7 +244,7 @@ def draw_coord_system(
                 cv2.putText(
                     img,
                     f"{uy:+d}",
-                    (int(rx) + 4, py - 4),
+                    (int(ox) + 4, py - 4),
                     cv2.FONT_HERSHEY_SIMPLEX,
                     0.35,
                     label_color,
@@ -232,28 +252,28 @@ def draw_coord_system(
                 )
 
     # --- origin + both markers ---
-    cv2.circle(img, (int(rx), int(oy)), 4, axis_color, -1)
+    cv2.circle(img, (int(ox), int(oy)), 4, axis_color, -1)
     cv2.putText(
         img,
-        "(0,0)" if y_offset else "(0,0) ref",
-        (int(rx) + 6, int(oy) + 16),
+        "(0,0)" if shifted else "(0,0) ref",
+        (int(ox) + 6, int(oy) + 16),
         cv2.FONT_HERSHEY_SIMPLEX,
         0.4,
         axis_color,
         1,
     )
-    if y_offset:
+    if shifted:
         cv2.circle(img, (int(rx), int(ry)), 4, ref_color, -1)
         cv2.putText(
             img,
-            f"ref1 (y_offset {y_offset:+.2f})",
+            f"ref1 (x_offset {x_offset:+.2f}, y_offset {y_offset:+.2f})",
             (int(rx) + 6, int(ry) + 4),
             cv2.FONT_HERSHEY_SIMPLEX,
             0.4,
             ref_color,
             1,
         )
-    try:
+    if ref2 is not None:
         cv2.circle(img, (int(ref2[0]), int(ref2[1])), 4, ref_color, -1)
         cv2.putText(
             img,
@@ -264,7 +284,7 @@ def draw_coord_system(
             ref_color,
             1,
         )
-    except TypeError as te:
+    else:
         print("ref2 doesn't exist")
     cv2.circle(img, abs_center, 12, (255, 255, 0), -1)
     _draw_protractor(img, abs_center, radius=300)
@@ -272,11 +292,9 @@ def draw_coord_system(
     # --- detections: box + center + unit coordinate ---
     names = detections.data["class_name"]
     for i, name in enumerate(names):
-        # if name not in keep:
-        #     continue
         x1, y1, x2, y2 = [int(v) for v in detections.xyxy[i]]
         cx, cy = (x1 + x2) / 2.0, (y1 + y2) / 2.0
-        ux = (cx - rx) * upp
+        ux = (cx - ox) * upp
         uy = (oy - cy) * upp
 
         cv2.rectangle(img, (x1, y1), (x2, y2), box_color, 2)
@@ -294,11 +312,9 @@ def draw_coord_system(
             1,
         )
 
-        # --- cleaned objects: blue boxes (overlay on raw green) ---
+    # --- cleaned objects: blue boxes (overlay on raw green) ---
     if cleaned is not None:
-        _draw_cleaned_boxes(img, cleaned, rx, oy, upp)
-
-    if cleaned is not None:
+        _draw_cleaned_boxes(img, cleaned, ox, oy, upp)
         _draw_owned_dots(img, cleaned)
 
     if save:
@@ -327,11 +343,14 @@ def _draw_owned_dots(img, cleaned):
         cv2.circle(img, (cx, cy), 10, color, -1)
         cv2.circle(img, (cx, cy), 10, (0, 0, 0), 2)  # black outline for visibility
 
-    dot(cleaned.get("my_car"), YELLOW)
-    dot(cleaned.get("opp_car"), PINK)
-    dot(cleaned.get("ball")[0], WHITE)
-    for g in cleaned.get("goal", []):
-        dot(g, YELLOW if g[0] >= 0 else PINK)  # +x side = yours
+    try:
+        dot(cleaned.get("my_car"), YELLOW)
+        dot(cleaned.get("opp_car"), PINK)
+        dot(cleaned.get("ball")[0], WHITE)
+        for g in cleaned.get("goal", []):
+            dot(g, YELLOW if g[0] >= 0 else PINK)  # +x side = yours
+    except TypeError:
+        print(f"cleaned: {cleaned}")
 
 
 def find_class_center(detections, target):
