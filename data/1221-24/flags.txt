@@ -1,0 +1,78 @@
+FLAG: velocity flagged: mininum speed not met - vx: 0.0, vy: 0.0, speed: 0.0,  For observation number: 0 
+For observation number: 1 
+For observation number: 2 
+For observation number: 3 
+For observation number: 4 
+For observation number: 5 
+For observation number: 6 
+For observation number: 7 
+For observation number: 8 
+FLAG: missing jump indicator,  FLAG: missing boost indicator,  For observation number: 9 
+FLAG: missing boost indicator,  For observation number: 10 
+FLAG: missing boost indicator,  For observation number: 11 
+FLAG: missing boost indicator,  For observation number: 12 
+FLAG: missing boost indicator,  For observation number: 13 
+FLAG: missing boost indicator,  For observation number: 14 
+FLAG: missing boost indicator,  For observation number: 15 
+FLAG: cars=2 but no valid below-marker assignment,  FLAG: missing jump indicator,  FLAG: missing boost indicator,  FLAG: balls=2 (expected 1),  FLAG: absurd velocity 66 on car,  For observation number: 16 
+FLAG: cars=1 (expected 2),  For observation number: 17 
+FLAG: cars=1 (expected 2),  FLAG: missing boost indicator,  For observation number: 18 
+FLAG: missing boost indicator,  For observation number: 19 
+FLAG: missing boost indicator,  For observation number: 20 
+FLAG: missing boost indicator,  For observation number: 21 
+FLAG: joysticks=0 (expected 1),  FLAG: missing boost indicator,  For observation number: 22 
+For observation number: 23 
+FLAG: cars=3 (expected 2),  For observation number: 24 
+For observation number: 25 
+FLAG: cars=1 (expected 2),  For observation number: 26 
+FLAG: cars=1 (expected 2),  For observation number: 27 
+For observation number: 28 
+FLAG: cars=1 (expected 2),  For observation number: 29 
+For observation number: 30 
+FLAG: missing jump indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 5.672825189126223, curr_speed: 0.3513122955981019, diff: 5.321512893528121,  For observation number: 31 
+FLAG: missing jump indicator,  For observation number: 32 
+For observation number: 33 
+FLAG: missing jump indicator,  For observation number: 34 
+FLAG: missing jump indicator,  For observation number: 35 
+FLAG: missing jump indicator,  For observation number: 36 
+For observation number: 37 
+FLAG: missing boost indicator,  For observation number: 38 
+FLAG: missing boost indicator,  For observation number: 39 
+FLAG: missing boost indicator,  For observation number: 40 
+FLAG: missing boost indicator,  FLAG: velocity flagged: speed changed too quickly - prev_speed: 4.6894074982977605, curr_speed: 1.4110802671197014, diff: 3.278327231178059,  For observation number: 41 
+FLAG: missing jump indicator,  FLAG: missing boost indicator,  FLAG: balls=2 (expected 1),  For observation number: 42 
+FLAG: missing jump indicator,  FLAG: missing boost indicator,  For observation number: 43 
+FLAG: missing jump indicator,  FLAG: missing boost indicator,  For observation number: 44 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 1.0609194165876363, curr_speed: 4.589835346073535, diff: 3.5289159294858985,  For observation number: 45 
+For observation number: 46 
+For observation number: 47 
+For observation number: 48 
+For observation number: 49 
+For observation number: 50 
+FLAG: missing boost indicator,  For observation number: 51 
+For observation number: 52 
+For observation number: 53 
+For observation number: 54 
+For observation number: 55 
+For observation number: 56 
+For observation number: 57 
+For observation number: 58 
+For observation number: 59 
+For observation number: 60 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 6.913538979403375, curr_speed: 10.408166892872083, diff: 3.494627913468708,  For observation number: 61 
+FLAG: cars=3 (expected 2),  FLAG: velocity flagged: speed changed too quickly - prev_speed: 10.408166892872083, curr_speed: 7.392421554881922, diff: 3.015745337990161,  For observation number: 62 
+FLAG: velocity flagged: speed changed too quickly - prev_speed: 7.392421554881922, curr_speed: 11.127954334373898, diff: 3.735532779491976,  For observation number: 63 
+For observation number: 64 
+For observation number: 65 
+For observation number: 66 
+FLAG: missing boost indicator,  For observation number: 67 
+FLAG: missing boost indicator,  For observation number: 68 
+FLAG: missing boost indicator,  For observation number: 69 
+FLAG: missing boost indicator,  For observation number: 70 
+FLAG: missing boost indicator,  For observation number: 71 
+FLAG: missing boost indicator,  For observation number: 72 
+FLAG: missing boost indicator,  For observation number: 73 
+FLAG: missing boost indicator,  For observation number: 74 
+FLAG: missing boost indicator,  For observation number: 75 
+FLAG: missing boost indicator,  For observation number: 76 
+FLAG: cars=1 (expected 2),  FLAG: missing boost indicator,  For observation number: 77 
